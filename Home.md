@@ -1,9 +1,9 @@
 # Campaign Platform
 
 # API Spec
-| Request URL | Method | Request JSON | Response JSON |
+| Request URL | Method | Parameter:type | Response JSON |
 | - | - | - | - |
-| (추가바람) | get | { LocationID: 'int' } | { image : [image array] } |
+| /api/campaign/read/locationID | get | locationID: "int" | { “isExist”: “true” or “false”, “images” : [{ “url”:“http://abdc.com/a12398“},{ “url”:“http://abdc.com/a12312323 (http://abdc.com/a12398)“}]} |
 
 # SDK
 array loadCampaign( int LocationID )
