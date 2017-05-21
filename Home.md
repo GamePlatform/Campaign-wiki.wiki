@@ -6,4 +6,4 @@
 | (추가바람) | get | { LocationID: 'int' } | { image : [image array] } |
 
 # SDK
-loadCampaign( int LocationID )
+array loadCampaign( int LocationID )
