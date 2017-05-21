@@ -3,7 +3,7 @@
 # API Spec
 | Request URL | Method | Parameter:type | Response JSON |
 | - | - | - | - |
-| /api/campaign/read/locaitons/{locaitonID} | GET | locationID: "int" | { “images” : [{ “url”:“http://abdc.com/a12398“},{ “url”:“http://abdc.com/a12312323"}]} |
+| /api/campaign/read/locaitons/{locaitonID} | GET | locationID: "String" | { “images” : [{ “url”:“http://abdc.com/a12398“},{ “url”:“http://abdc.com/a12312323"}]} |
 
 # SDK
 array loadCampaign( int LocationID )
