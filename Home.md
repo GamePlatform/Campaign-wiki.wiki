@@ -3,12 +3,13 @@
 
 # API Spec
 | Version | 0.0.1 |
+
 | Request URL | Method | Request JSON | Response JSON |
 | - | - | - | - |
 | /api/campaign/locaitons/{locaitonID(String)} | GET | - | { “images” : [{ “url”:“http://abdc.com/a12398“},{ “url”:“http://abdc.com/a12312323"}]} |
 
-
 | Version | 0.0.2 |
+
 | Request URL | Method | Request JSON | Response JSON |
 | - | - | - | - |
 | /api/campaign/locations/{locaitonID(String)}?app_id={appID(String)}&device_id={deviceID(String)}&except_campaign={campaginID_1(String)}&except_campaign={campaginID_2(String)}&except_campaign={campaginID_3(String)} | GET | - | 준비중 |
