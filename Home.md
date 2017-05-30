@@ -14,7 +14,7 @@
 
 | Request URL | Method | Request parameter | Response JSON |
 | - | - | - | - |
-| /api/campaign/locations/{locaitonID(String)}?app_id={appID(String)}&device_id={deviceID(String)}&except_campaign={campaginID_1(String)}&except_campaign={campaginID_2(String)}&except_campaign={campaginID_3(String)} | GET |  | 준비중 |
+| /api/campaign/locations/{locaitonID(String)}?aid={appID(String)}&did={deviceID(String)}&ec={campaginID_1(String)}&ec={campaginID_2(String)}&ec={campaginID_3(String)} | GET |  | 준비중 |
 
 # SDK
 void loadCampaign( int LocationID )
