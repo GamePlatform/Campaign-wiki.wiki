@@ -14,7 +14,7 @@
 
 | Request URL | Method | Request parameter | Response JSON |
 | - | - | - | - |
-| /api/campaign/locations/{locaitonID(String)}?aid={appID(String)}&did={deviceID(String)}&ec={campaginID_1(String)}&ec={campaginID_2(String)}&ec={campaginID_3(String)} | GET |  | 준비중 |
+| /api/campaign/locations/{locaitonID(String)}?aid={appID(String)}&did={deviceID(String)}&ec={campaginID_1(String)}&ec={campaginID_2(String)}&ec={campaginID_3(String)} | GET |  | {'aid':{aid(String)},'did':{did(String)},'images':[{'url':'http://wallpaper-gallery.net/images/image/image-13.jpg'},{'url':'https://www.w3schools.com/css/img_fjords.jpg'}]} |
 
 # SDK
 void loadCampaign( int LocationID )
