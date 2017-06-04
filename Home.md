@@ -14,7 +14,11 @@
 
 | Request URL | Method | Request parameter | Response JSON |
 | - | - | - | - |
-| /api/campaign/locations/{locaitonID(String)}?aid={appID(String)}&did={deviceID(String)}&ec={campaginID_1(String)}&ec={campaginID_2(String)}&ec={campaginID_3(String)} | GET |  | {'aid':{aid(String)},'did':{did(String)},'images':[{'url':'http://wallpaper-gallery.net/images/image/image-13.jpg'},{'url':'https://www.w3schools.com/css/img_fjords.jpg'}]} |
+| /api/campaign/locations/{locaitonID(String)}?aid={appID(String)}&did={deviceID(String)}&ec={campaginID_1(String)}&ec={campaginID_2(String)}&ec={campaginID_3(String)} | GET |  | { "count": 2 , "campaigns" : [ { "order": 1, "campaign_id" : "abcadf", "url" : "http://abdc.com/a12398", "ad_expire_day": 7 }
+,
+{ "order": 2, "campaign_id" : "zxcv", "url" : "http://abdc.com/a12398", "ad_expire_day": 1 } 
+] 
+} |
 
 # SDK
 void loadCampaign( int LocationID )
