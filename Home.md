@@ -18,8 +18,9 @@
 
 | Request URL | Method | Request JSON | Response JSON |
 | - | - | - | - |
-| /api/apps | GET |  | ```{ "count" : 1 , "apps" : [ { "id" : 1, "title" : "test" } ] }``` |
+| /api/apps | GET |  | ```{ "count" : 2 , "apps" : [ { "id" : 1, "title" : "test1" }, { "id" : 2, "title" : "test2" } ] }``` |
 | /api/apps | POST | ```{ "app_info" : [ { "id" : 6, "title" : "test6" } ] }``` |  |
+| /api/apps/:aid | GET |  | ```{ "count" : 1 , "apps" : [ { "title" : "test1" } ] }``` |
 
 # SDK
 void loadCampaign( int LocationID )
