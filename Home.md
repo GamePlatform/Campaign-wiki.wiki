@@ -20,6 +20,8 @@
 | - | - | - | - |
 | /api/apps | GET |  | ```{ "count" : 2 , "apps" : [ { "id" : 1, "title" : "test1" }, { "id" : 2, "title" : "test2" } ] }``` |
 | /api/apps | POST | ```{ "app_info" : [ { "id" : 6, "title" : "test6" } ] }``` |  |
+| /api/apps/:aid | PUT |  | ```{'result':'Your app has been successfully updated.'}``` |
+| /api/apps/:aid | DELETE |  | ```{'result':'Your app has been successfully deleted.'}``` |
 | /api/apps/:aid | GET |  | ```{ "title" : "test1" }``` |
 
 # SDK
