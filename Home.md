@@ -15,7 +15,7 @@
 | Request URL | Method | Request parameter | Response JSON |
 | - | - | - | - |
 | /api/apps/:appid/locations/:locaitonid/campaigns?ec=:campaginid_1&ec=:campaginid_2&ec=:campaginid_3 | GET |  | ```status:200, { "count": 2 , "campaigns" : [ { "id":"1","order": 1, "title" : "7일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 7 },{ "id":"2", "order": 2, "title" : "1일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 1 } ]}``` |
-| /api/campaigns/:campaignid | GET |  | { "order": 1, "title" : "7일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 7} |
+| /api/campaigns/:campaignid | GET |  | { "order": 1, "title" : "7일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 7, "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01" } |
 | /api/campaigns/url | POST | {"title" : "7일동안 광고 다시 보지 않기", "url" : "http://abdc.com/a12398", "expireDay" : "7", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"} | ```status:200, success``` |
 
 | Request URL | Method | Request JSON | Response JSON |
