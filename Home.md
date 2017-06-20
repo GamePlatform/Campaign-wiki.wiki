@@ -7,7 +7,7 @@
 
 | Request URL | Method | Request JSON | Response JSON |
 | - | - | - | - |
-| /api/campaign/locaitons/:locaitonID | GET |  | { “images” : [{ “url”:“http://abdc.com/a12398“},{ “url”:“http://abdc.com/a12312323"}]} |
+| /api/campaign/locaitons/:locaitonid | GET |  | { “images” : [{ “url”:“http://abdc.com/a12398“},{ “url”:“http://abdc.com/a12312323"}]} |
 
 | Version | 0.0.2 |
 | - | - |
