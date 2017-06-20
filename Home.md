@@ -14,7 +14,7 @@
 
 | Request URL | Method | Request parameter | Response JSON |
 | - | - | - | - |
-| /api/apps/{appID}/locations/{locaitonID(String)}?did={deviceID(String)}&ec={campaginID_1(String)}&ec={campaginID_2(String)}&ec={campaginID_3(String)} | GET |  | ```status:200, { "count": 2 , "campaigns" : [ { "campaign_order": 1, "title" : "7일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 7 },{ "order": 2, "title" : "1일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 1 } ]}``` |
+| /api/apps/:appID/locations/:locaitonID?ec=:campaginID_1(String)&ec=:campaginID_2(String)&ec=:campaginID_3(String) | GET |  | ```status:200, { "count": 2 , "campaigns" : [ { "campaign_order": 1, "title" : "7일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 7 },{ "order": 2, "title" : "1일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 1 } ]}``` |
 
 | Request URL | Method | Request JSON | Response JSON |
 | - | - | - | - |
