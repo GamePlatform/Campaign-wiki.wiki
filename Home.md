@@ -19,7 +19,7 @@
 | Request URL | Method | Request JSON | Response JSON |
 | - | - | - | - |
 | /api/apps | GET |  | ```status:200, { "count" : 2 , "apps" : [ { "id" : 1, "title" : "test1" }, { "id" : 2, "title" : "test2" } ] }``` |
-| /api/apps | POST | ```{ "app_info" : [ { "id" : 6, "title" : "test6" } ] }``` | ```status:200, {'result':'Your app has been successfully registered.'}``` |
+| /api/apps | POST | ```{ "app_info" : [ "title" : "test6" ] }``` | ```status:200, {'result':'Your app has been successfully registered.'}``` |
 | /api/apps/:appid | PUT |  | ```status:200, {'result':'Your app has been successfully updated.'}``` |
 | /api/apps/:appid | DELETE |  | ```status:200, {'result':'Your app has been successfully deleted.'}``` |
 | /api/apps/:appid | GET |  | ```status:200, { "title" : "test1" }``` |
