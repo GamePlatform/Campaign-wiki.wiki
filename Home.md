@@ -26,8 +26,8 @@
 | - | - | - | - | - |
 | true | /api/apps | GET |  | ```status:200, { "count" : 2 , "apps" : [ { "id" : 1, "title" : "test1" }, { "id" : 2, "title" : "test2" } ] }``` |
 | true | /api/apps | POST | ```{ "app_info" : [ "title" : "test6" ] }``` | ```status:200, {'result':'Your app has been successfully registered.'}``` |
-| true | /api/apps/:appid | PUT |  | ```status:200, {'result':'Your app has been successfully updated.'}``` |
-| true | /api/apps/:appid | DELETE |  | ```status:200, {'result':'Your app has been successfully deleted.'}``` |
+| false | /api/apps/:appid | PUT |  | ```status:200, {'result':'Your app has been successfully updated.'}``` |
+| false | /api/apps/:appid | DELETE |  | ```status:200, {'result':'Your app has been successfully deleted.'}``` |
 | true | /api/apps/:appid | GET |  | ```status:200, { "title" : "test1" }``` |
 
 # SDK
