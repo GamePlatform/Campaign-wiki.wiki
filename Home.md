@@ -12,23 +12,23 @@
 | Version | 0.0.2 |
 | - | - |
 
-| Request URL | Method | Request parameter | Response JSON |
-| - | - | - | - |
-| /api/apps/:appid/locations/:locaitonid/campaigns?ec=:campaginid_1&ec=:campaginid_2&ec=:campaginid_3 | GET |  | ```status:200, { "count": 2 , "campaigns" : [ { "id":"1","order": 1, "title" : "7일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 7 },{ "id":"2", "order": 2, "title" : "1일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 1 } ]}``` |
-| /api/campaigns/:campaignid | GET |  | ```status:200, { "title" : "7일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 7, "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01" } ```|
-| /api/campaigns/url | POST | ```{"title" : "7일동안 광고 다시 보지 않기", "url" : "http://abdc.com/a12398", "expireDay" : "7", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"}``` | ```status:200, success``` |
-| /api/campaigns/image | POST | ```{"title" : "7일동안 광고 다시 보지 않기", "expireDay" : "7", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"}, + image 첨부파일``` | ```status:200, success``` |
-| /api/campaigns/:campaignid/url | PUT | ```{"title" : "1일동안 광고 다시 보지 않기", "url" : "http://abdc.com/a12398", "expireDay" : "1", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"}``` | ```status:200, success``` |
-| /api/campaigns/:campaignid/image | PUT | ```{"title" : "1일동안 광고 다시 보지 않기", "expireDay" : "1", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"} + image 변경``` | ```status:200, success``` |
-| /api/campaigns/:campaignid | DELETE |  | ```status:200, success``` |
+| Available | Request URL | Method | Request parameter | Response JSON |
+| - | - | - | - | - |
+| false | /api/apps/:appid/locations/:locaitonid/campaigns?ec=:campaginid_1&ec=:campaginid_2&ec=:campaginid_3 | GET |  | ```status:200, { "count": 2 , "campaigns" : [ { "id":"1","order": 1, "title" : "7일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 7 },{ "id":"2", "order": 2, "title" : "1일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 1 } ]}``` |
+| false | /api/campaigns/:campaignid | GET |  | ```status:200, { "title" : "7일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 7, "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01" } ```|
+| true | /api/campaigns/url | POST | ```{"title" : "7일동안 광고 다시 보지 않기", "url" : "http://abdc.com/a12398", "expireDay" : "7", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"}``` | ```status:200, success``` |
+| false | /api/campaigns/image | POST | ```{"title" : "7일동안 광고 다시 보지 않기", "expireDay" : "7", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"}, + image 첨부파일``` | ```status:200, success``` |
+| false | /api/campaigns/:campaignid/url | PUT | ```{"title" : "1일동안 광고 다시 보지 않기", "url" : "http://abdc.com/a12398", "expireDay" : "1", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"}``` | ```status:200, success``` |
+| false | /api/campaigns/:campaignid/image | PUT | ```{"title" : "1일동안 광고 다시 보지 않기", "expireDay" : "1", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"} + image 변경``` | ```status:200, success``` |
+| false | /api/campaigns/:campaignid | DELETE |  | ```status:200, success``` |
 
-| Request URL | Method | Request JSON | Response JSON |
+| Available | Request URL | Method | Request JSON | Response JSON |
 | - | - | - | - |
-| /api/apps | GET |  | ```status:200, { "count" : 2 , "apps" : [ { "id" : 1, "title" : "test1" }, { "id" : 2, "title" : "test2" } ] }``` |
-| /api/apps | POST | ```{ "app_info" : [ "title" : "test6" ] }``` | ```status:200, {'result':'Your app has been successfully registered.'}``` |
-| /api/apps/:appid | PUT |  | ```status:200, {'result':'Your app has been successfully updated.'}``` |
-| /api/apps/:appid | DELETE |  | ```status:200, {'result':'Your app has been successfully deleted.'}``` |
-| /api/apps/:appid | GET |  | ```status:200, { "title" : "test1" }``` |
+| true | /api/apps | GET |  | ```status:200, { "count" : 2 , "apps" : [ { "id" : 1, "title" : "test1" }, { "id" : 2, "title" : "test2" } ] }``` |
+| true | /api/apps | POST | ```{ "app_info" : [ "title" : "test6" ] }``` | ```status:200, {'result':'Your app has been successfully registered.'}``` |
+| true | /api/apps/:appid | PUT |  | ```status:200, {'result':'Your app has been successfully updated.'}``` |
+| true | /api/apps/:appid | DELETE |  | ```status:200, {'result':'Your app has been successfully deleted.'}``` |
+| true | /api/apps/:appid | GET |  | ```status:200, { "title" : "test1" }``` |
 
 # SDK
 void loadCampaign( int LocationID )
