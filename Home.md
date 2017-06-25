@@ -23,7 +23,7 @@
 | false | /api/campaigns/:campaignid | DELETE |  | ```status:200, success``` |
 
 | Available | Request URL | Method | Request JSON | Response JSON |
-| - | - | - | - |
+| - | - | - | - | - |
 | true | /api/apps | GET |  | ```status:200, { "count" : 2 , "apps" : [ { "id" : 1, "title" : "test1" }, { "id" : 2, "title" : "test2" } ] }``` |
 | true | /api/apps | POST | ```{ "app_info" : [ "title" : "test6" ] }``` | ```status:200, {'result':'Your app has been successfully registered.'}``` |
 | true | /api/apps/:appid | PUT |  | ```status:200, {'result':'Your app has been successfully updated.'}``` |
