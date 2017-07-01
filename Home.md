@@ -20,7 +20,7 @@
 | true | /api/campaigns/ | GET |  | ```status:200, { count: 1, campaigns: [{"id":1,"title":"7일동안 광고 보지 않기","url":"http://www.nate.com","ad_expire_day":7,"start_date":"1989-07-27T17:13:33.000Z","end_date":"2017-09-21T16:01:01.000Z","createdAt":"2017-06-19T15:00:00.000Z","modifiedAt":"2017-06-28T05:03:54.000Z"}] ```|
 | false | /api/campaigns/:campaignid | GET |  | ```status:200, {"id":1,"title":"7일동안 광고 보지 않기","url":"http://www.nate.com","ad_expire_day":7,"start_date":"1989-07-27T17:13:33.000Z","end_date":"2017-09-21T16:01:01.000Z","createdAt":"2017-06-19T15:00:00.000Z","modifiedAt":"2017-06-28T05:03:54.000Z"} ```|
 | true | /api/campaigns/url | POST | ```{"title" : "7일동안 광고 다시 보지 않기", "url" : "http://abdc.com/a12398", "expireDay" : "7", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"}``` | ```status:200, success``` |
-| true | /api/campaigns/image | POST | ```{"title" : "7일동안 광고 다시 보지 않기", "expireDay" : "7", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"}, + image 첨부파일``` | ```status:200, success``` |
+| true | /api/campaigns/image | POST | ```[TYPE - form data] {"title" : "7일동안 광고 다시 보지 않기", "expireDay" : "7", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01, uploadImage : imagefile }``` | ```status:200, success``` |
 | true| /api/campaigns/:campaignid | PUT | ```{"title" : "1일동안 광고 다시 보지 않기", "url" : "http://abdc.com/a12398", "expireDay" : "1", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"}``` | ```status:200, success``` |
 | false | /api/campaigns/:campaignid | DELETE |  | ```status:200, success``` |
 
