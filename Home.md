@@ -15,9 +15,8 @@
 | Available | Request URL | Method | Request parameter | Response JSON |
 | - | - | - | - | - |
 | true | /api/apps/:appid/locations/:locaitonid/campaigns?ec=:campaginid_1&ec=:campaginid_2&ec=:campaginid_3 | GET |  | ```status:200, { "count": 2 , "campaigns" : [ { "id":"1","order": 1, "title" : "7일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 7 },{ "id":"2", "order": 2, "title" : "1일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 1 } ]}``` |
-| true | /api/apps/:appid/locations/:locaitonid/campaigns | POST | {
-"campaigns": [{"campaign_id": 1, "campaign_order": 1}, {"campaign_id": 3, "campaign_order": 2}]} | ```status:200, {'result':'Your campaigns have been successfully registered.'}``` |
-| true | /api/apps/:appid/locations/:locaitonid/campaigns | DELETE | {"campaigns": [{"campaign_id": 2}, {"campaign_id": 4}]} | ```status:200, {'result':'Your app has been successfully deleted.'}``` |
+| true | /api/apps/:appid/locations/:locaitonid/campaigns | POST | ```{"campaigns": [{"campaign_id": 1, "campaign_order": 1}, {"campaign_id": 3, "campaign_order": 2}]}``` | ```status:200, {'result':'Your campaigns have been successfully registered.'}``` |
+| true | /api/apps/:appid/locations/:locaitonid/campaigns | DELETE | ```{"campaigns": [{"campaign_id": 2}, {"campaign_id": 4}]}``` | ```status:200, {'result':'Your app has been successfully deleted.'}``` |
 | false | /api/campaigns/:campaignid | GET |  | ```status:200, { "title" : "7일동안 광고 보지 않기", "url" : "http://abdc.com/a12398", "ad_expire_day": 7, "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01" } ```|
 | true | /api/campaigns/url | POST | ```{"title" : "7일동안 광고 다시 보지 않기", "url" : "http://abdc.com/a12398", "expireDay" : "7", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"}``` | ```status:200, success``` |
 | false | /api/campaigns/image | POST | ```{"title" : "7일동안 광고 다시 보지 않기", "expireDay" : "7", "startDate": "1999-06-20 02:13:33", "endDate": "2018-06-20 01:01:01"}, + image 첨부파일``` | ```status:200, success``` |
