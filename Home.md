@@ -2,6 +2,32 @@
 게임내 광고(팝업)을 쉽게 쉽게 띄울수 있도록 webview와 이미지 등록 운영툴을 제공하는 서비스
 
 # API Spec
+
+
+| code&msg |
+'code': 0,
+'msg': 'suc'
+
+'code': -1,
+'msg': 'query error',
+'result': err
+
+'code': -2,
+'msg': 'nothing changed'
+
+'code': -3,
+'msg': 'invalid parameter'
+
+'code': -4,
+'msg': 'transaction error',
+'result': err
+
+'code': -5,
+'msg': 'upload error'
+
+'code': -6,
+'msg': 'noting to get'
+
 | Version | 0.0.1 |
 | - | - |
 
