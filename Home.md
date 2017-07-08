@@ -5,6 +5,7 @@
 
 
 | code&msg |
+| - |
 
 'code': 0,
 'msg': 'suc'
