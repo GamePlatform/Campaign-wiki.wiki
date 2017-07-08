@@ -11,8 +11,7 @@
 'msg': 'suc'
 
 'code': -1,
-'msg': 'query error',
-'result': err
+'msg': 'query error'
 
 'code': -2,
 'msg': 'nothing changed'
@@ -21,8 +20,7 @@
 'msg': 'invalid parameter'
 
 'code': -4,
-'msg': 'transaction error',
-'result': err
+'msg': 'transaction error'
 
 'code': -5,
 'msg': 'upload error'
