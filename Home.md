@@ -58,5 +58,12 @@
 | true | /api/apps/:appid | DELETE |  | ```status:200, {'result':'Your app has been successfully deleted.'}``` |
 | true | /api/apps/:appid | GET |  | ```status:200, { "title" : "test1" }``` |
 
+| Available | Request URL | Method | Request JSON | Response JSON |
+| - | - | - | - | - |
+| true | /api/apps/:appid/locations | GET |  | ```status:200, {'code': 0,'msg': 'suc','result': getRows} ``` |
+| true | /api/apps/:appid/locations/:locationid | GET |  | ```status:200, {'code': 0,'msg': 'suc','result': getRow}``` |
+| true | /api/apps/:appid/locations | POST |  | ```status:200, {'code': 0,'msg': 'suc'}``` |
+| true | /api/apps/:appid/locations | DELETE |  | ```status:200, {'code': 0,'msg': 'suc'}``` |
+
 # SDK
 void loadCampaign( int LocationID )
