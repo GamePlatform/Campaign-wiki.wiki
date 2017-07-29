@@ -63,7 +63,7 @@
 | true | /api/apps/:appid/locations | GET |  | ```status:200, {'code': 0,'msg': 'suc','result': getRows} ``` |
 | true | /api/apps/:appid/locations/:locationid | GET |  | ```status:200, {'code': 0,'msg': 'suc','result': getRow}``` |
 | true | /api/apps/:appid/locations | POST |  | ```status:200, {'code': 0,'msg': 'suc'}``` |
-| true | /api/apps/:appid/locations | DELETE |  | ```status:200, {'code': 0,'msg': 'suc'}``` |
+| true | /api/apps/:appid/locations | DELETE | ```{"location_list": [{"seq": 16},{"seq": 17}]}``` | ```status:200, {'code': 0,'msg': 'suc'}``` |
 
 # SDK
 void loadCampaign( int LocationID )
