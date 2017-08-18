@@ -65,5 +65,11 @@
 | true | /api/apps/:appid/locations | POST |  | ```status:200, {'code': 0,'msg': 'suc'}``` |
 | true | /api/apps/:appid/locations | DELETE | ```{"location_list": [{"seq": 16},{"seq": 17}]}``` | ```status:200, {'code': 0,'msg': 'suc'}``` |
 
+| Available | Request URL | Method | Request JSON | Response JSON |
+| - | - | - | - | - |
+| true | /api/campaigns/:campaignid/click | GET |  | ```status:200, { 'code': 0, 'msg': 'suc', 'result': ["campaign_id":1, "device_id":2, "type":1, number:3] }``` |
+| true | /api/campaigns/:campaignid/click/:clickType | GET |  | ```status:200, { 'code': 0, 'msg': 'suc', 'result': ["campaign_id":1, "device_id":2, "type":1, number:3]] }``` |
+| true | /api/campaigns/:campaignid/click | POST | ```{"deviceid": "2", "clickType":"exposure"}``` | ```status:200, { 'code': 0, 'msg': 'suc' }``` |
+
 # SDK
 void loadCampaign( int LocationID )
